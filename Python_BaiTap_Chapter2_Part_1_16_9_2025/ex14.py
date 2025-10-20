@@ -1,0 +1,10 @@
+import math
+a = int(input("Nhập số nguyên a: "))
+b = int(input("Nhập số nguyên b: "))
+print(f"Tổng a + b = {a + b}")
+print(f"Hiệu a - b = {a - b}")  
+print(f"Tích a * b = {a * b}")
+print(f"Thương a / b = {a / b}")
+print(f"Phần dư a % b = {a % b}")
+print(f"Kết quả của log10(a) = {math.log10(a)}")
+print(f"Lũy thừa a ** b = {a ** b}")
